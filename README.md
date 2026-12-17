@@ -19,7 +19,7 @@
 ```yaml
 name: "Nguyễn Trần Nhân Đức"
 role: "Fullstack Developer"
-studying_at: "FPT Polytechnic Đà Nẵng"
+studying_at: "FPT DaNang University "
 current_focus: "Vue.js / React + ASP.NET Core + Realtime Web Apps"
 side_quests: "Building side projects, exploring new tools, breaking things then fixing them"
 fun_fact: "I build things at night and debug them the next morning ☕"
